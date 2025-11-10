@@ -1,10 +1,14 @@
-# 🎓 Credenciales Universitarias Digitales
+# 🎓 UniPass
 
-> Aplicación móvil segura para gestionar y verificar credenciales estudiantiles digitales de forma instantánea.
+> Tu universidad en tu bolsillo
+
+**UniPass** es una aplicación móvil segura para gestionar y verificar credenciales estudiantiles digitales de forma instantánea.
 
 ## 📋 Descripción
 
-Esta aplicación Flutter permite a los estudiantes universitarios llevar su credencial estudiantil en formato digital, facilitando el acceso a instalaciones mientras proporciona un sistema robusto de verificación de identidad para el personal de seguridad.
+**UniPass** permite a los estudiantes universitarios llevar su credencial estudiantil en formato digital, facilitando el acceso a instalaciones mientras proporciona un sistema robusto de verificación de identidad para el personal de seguridad.
+
+Desarrollada con Flutter, UniPass combina seguridad de nivel empresarial con una experiencia de usuario fluida y moderna.
 
 ## 🎯 Criterios de Éxito
 
